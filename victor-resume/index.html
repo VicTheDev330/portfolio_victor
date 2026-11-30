@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Victor Johnson | Cloud & DevOps Engineer</title>
+<meta name="description" content="RHCSA-certified Cloud & DevOps professional: Linux, AWS, Docker, Terraform, CI/CD. MCA student.">
+<meta name="theme-color" content="#080808">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#080808;--bg2:#111;--card:#151515;--o:#FF5A1F;--o2:#FF7A30;--w:#F5F5F5;--m:#9A9A9A;--line:#262626}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--w);font:16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Space Grotesk',Inter,sans-serif}
+a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:auto;padding:0 22px}
+section{padding:84px 0}.alt{background:var(--bg2)}
+.tag{color:var(--o);font-size:.8rem;letter-spacing:.2em;font-weight:600;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);margin:6px 0 34px}
+.o{color:var(--o)}
+nav{position:fixed;inset:0 0 auto;z-index:50;transition:.3s}
+nav.s{background:rgba(8,8,8,.8);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;justify-content:space-between;align-items:center;height:66px}
+.logo{font-weight:700;font-size:1.3rem}.logo span{color:var(--o)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.85rem}
+nav ul a{color:var(--m);padding:6px 0;border-bottom:2px solid transparent;transition:.2s}
+nav ul a:hover,nav ul a.on{color:var(--w);border-color:var(--o)}
+#bt{display:none;background:none;border:1px solid var(--line);color:var(--w);border-radius:8px;padding:6px 12px;font-size:1.1rem}
+.hero{min-height:100vh;display:flex;align-items:center;padding-top:90px;position:relative;overflow:hidden;
+background:radial-gradient(600px 400px at 80% 40%,rgba(255,90,31,.16),transparent),linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px) 0 0/48px 48px,var(--bg)}
+.hg{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hi{color:var(--m);letter-spacing:.25em;font-size:.85rem}
+h1{font-size:clamp(3rem,8vw,5.6rem);line-height:1;margin:10px 0}
+.role{font-weight:600;letter-spacing:.18em;font-size:1.05rem}
+.type{color:var(--o2);min-height:1.8em;font-family:ui-monospace,Consolas,monospace;margin:8px 0}
+.type:after{content:"▌";animation:b 1s steps(2) infinite}@keyframes b{50%{opacity:0}}
+.hero p.d{color:var(--m);max-width:480px;margin-bottom:26px}
+.btn{display:inline-block;padding:12px 22px;border-radius:8px;font-weight:600;font-size:.9rem;border:1px solid var(--o);transition:.2s;cursor:pointer;font-family:inherit;color:var(--w);background:none}
+.btn.p{background:var(--o)}.btn:hover{transform:translateY(-2px);box-shadow:0 8px 24px rgba(255,90,31,.25)}
+.soc{margin-top:26px;display:flex;gap:12px;align-items:center;color:var(--m);font-size:.8rem}
+.soc a{border:1px solid var(--line);border-radius:50%;width:38px;height:38px;display:grid;place-items:center;color:var(--w);transition:.2s}
+.soc a:hover{border-color:var(--o);color:var(--o)}
+.ph{position:relative;justify-self:center;width:min(100%,400px);aspect-ratio:1;transition:transform .15s}
+.ph:before{content:"";position:absolute;inset:-14px -14px 14px 14px;border:2px solid var(--o);border-radius:28px;opacity:.6}
+.ph img{position:relative;width:100%;height:100%;object-fit:cover;border-radius:28px;filter:contrast(1.03)}
+.badge{position:absolute;right:-12px;bottom:26px;background:rgba(17,17,17,.92);border:1px solid var(--o);border-radius:12px;padding:12px 16px;font-size:.75rem;letter-spacing:.1em;box-shadow:0 10px 30px rgba(0,0,0,.5);animation:fl 5s ease-in-out infinite}
+.badge b{display:block;color:var(--o);font-size:.95rem}@keyframes fl{50%{transform:translateY(-8px)}}
+.grid{display:grid;gap:18px}.g2{grid-template-columns:1fr 1fr}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:24px;transition:.25s}
+.card:hover{transform:translateY(-5px);border-color:rgba(255,90,31,.6)}
+.about p{color:var(--m);margin-bottom:14px}
+.info div{display:flex;flex-direction:column;padding:14px 16px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.info small{color:var(--o);font-size:.7rem;letter-spacing:.15em;text-transform:uppercase}
+.sk h3{font-size:1rem;margin-bottom:14px}
+.pills{display:flex;flex-wrap:wrap;gap:8px}
+.pills span{font-size:.78rem;padding:5px 11px;border-radius:99px;background:#1d1d1d;border:1px solid var(--line);color:#ddd;transition:.2s}
+.pills span:hover{border-color:var(--o);color:var(--o)}
+.pr h3{font-size:1.15rem;margin:10px 0}
+.pr .viz{height:90px;border-radius:10px;background:linear-gradient(135deg,#1c1c1c,#0d0d0d);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;gap:10px;font-family:ui-monospace,monospace;font-size:.75rem;color:var(--o2);overflow:hidden}
+.pr .viz i{width:10px;height:10px;border-radius:50%;background:var(--o);animation:pl 2s infinite}.pr .viz i:nth-child(2){animation-delay:.4s}.pr .viz i:nth-child(3){animation-delay:.8s}
+@keyframes pl{50%{opacity:.25;transform:scale(.6)}}
+.pr ul{color:var(--m);font-size:.9rem;padding-left:18px;margin:10px 0}
+.pr li{margin:3px 0}
+.pr .more{max-height:0;overflow:hidden;transition:max-height .4s}.pr:hover .more,.pr:focus-within .more{max-height:260px}
+.links{display:flex;gap:10px;margin-top:14px}.links a{font-size:.8rem;border:1px solid var(--line);border-radius:7px;padding:6px 12px}.links a:hover{border-color:var(--o);color:var(--o)}
+.tl{border-left:2px solid var(--line);padding-left:28px;position:relative}
+.tl:before{content:"";position:absolute;left:-7px;top:6px;width:12px;height:12px;background:var(--o);border-radius:50%;box-shadow:0 0 0 5px rgba(255,90,31,.2)}
+.tl ul{color:var(--m);padding-left:18px;margin-top:12px}.tl li{margin:6px 0}
+.tl .when{color:var(--o);font-size:.85rem}
+.edu{display:grid;gap:22px}
+.pill-now{display:inline-block;background:rgba(255,90,31,.15);color:var(--o);border:1px solid var(--o);border-radius:99px;font-size:.7rem;padding:2px 10px;margin-left:8px;letter-spacing:.1em;vertical-align:middle}
+.cert .ic{font-size:1.8rem}.cert h3{font-size:1rem;margin-top:8px}.cert p{color:var(--m);font-size:.85rem}
+.ach{display:flex;gap:30px;align-items:center;background:linear-gradient(135deg,#1a0d07,#151515);border-color:var(--o)}
+.score{font-family:'Space Grotesk';font-size:4rem;font-weight:700;color:var(--o);line-height:1}.score small{font-size:1.4rem;color:var(--m)}
+.stat{text-align:center}.stat b{font-family:'Space Grotesk';font-size:2.4rem;color:var(--o);display:block}.stat span{color:var(--m);font-size:.85rem}
+form{display:grid;gap:12px}
+input,textarea{width:100%;background:var(--card);border:1px solid var(--line);color:var(--w);border-radius:8px;padding:12px 14px;font:inherit}
+input:focus,textarea:focus{outline:none;border-color:var(--o)}
+.ct h2{font-size:clamp(1.8rem,4.5vw,3rem)}
+footer{border-top:1px solid var(--line);padding:40px 0;color:var(--m);font-size:.85rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:20px}footer a:hover{color:var(--o)}
+.rv{opacity:0;transform:translateY(24px);transition:.7s}.rv.in{opacity:1;transform:none}
+@media(max-width:860px){.hg,.g2,.g3{grid-template-columns:1fr}.g4{grid-template-columns:1fr 1fr}.ph{order:-1;width:min(70%,300px)}
+#bt{display:block}nav ul{display:none;position:absolute;top:66px;left:0;right:0;flex-direction:column;background:#0c0c0c;padding:18px 22px;gap:14px;border-bottom:1px solid var(--line)}nav ul.open{display:flex}.ach{flex-direction:column;align-items:flex-start}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style></head><body>
+<nav id="nav"><div class="wrap"><a href="#home" class="logo">VICTOR<span>DEV</span></a>
+<button id="bt" aria-label="Menu" aria-expanded="false">☰</button>
+<ul id="menu"><li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#experience">Experience</a></li><li><a href="#education">Education</a></li><li><a href="#certs">Certifications</a></li><li><a href="#contact">Contact</a></li></ul></div></nav>
+<main>
+<section class="hero" id="home"><div class="wrap hg"><div>
+<div class="hi">HELLO, I'M</div><h1>VICTOR<br><span class="o">JOHNSON</span></h1>
+<div class="role">CLOUD &amp; DEVOPS ENGINEER</div><div class="type" id="type" aria-live="off"></div>
+<p class="d">I build, automate and maintain reliable infrastructure using Linux, AWS, Docker, Terraform and DevOps tools.</p>
+<a class="btn p" href="#projects">Explore My Projects</a> <a class="btn" href="/Victor-Johnson-Resume.pdf" download>Download Resume</a>
+<div class="soc">FIND ME ON <a href="https://github.com/VicTheDev330" aria-label="GitHub" target="_blank" rel="noopener">GH</a><a href="#" id="li" aria-label="LinkedIn" target="_blank" rel="noopener">in</a></div></div>
+<div class="ph" id="ph"><img src="assets/victor.jpg" alt="Portrait of Victor Johnson" width="400" height="400"><div class="badge">RHCSA CERTIFIED<b>CLOUD &amp; DEVOPS</b></div></div></div></section>
+
+<section class="alt" id="about"><div class="wrap"><div class="tag">Who I am</div><h2>ABOUT ME</h2>
+<div class="grid g2 about"><div class="rv"><p>I'm a Cloud &amp; DevOps enthusiast passionate about Linux administration, cloud infrastructure, automation and building reliable deployment environments.</p><p>My hands-on experience includes managing Linux servers, deploying applications, automating infrastructure using Terraform, configuring CI/CD pipelines, containerizing applications with Docker and working with AWS services.</p><p>I believe in learning through practical implementation, troubleshooting real problems and building systems that are scalable, reliable and secure.</p></div>
+<div class="grid g2 info rv"><div><small>Name</small>Victor Johnson</div><div><small>Role</small>Cloud &amp; DevOps Engineer</div><div><small>Location</small>Kerala, India</div><div><small>Certification</small>RHCSA</div><div><small>Focus</small>Linux, Cloud &amp; Automation</div><div><small>Availability</small>Open to Opportunities</div></div></div></div></section>
+
+<section id="skills"><div class="wrap"><div class="tag">Toolbox</div><h2>TECHNICAL SKILLS</h2><div class="grid g3 sk" id="skg"></div></div></section>
+
+<section class="alt" id="projects"><div class="wrap"><div class="tag">Selected work</div><h2>PROJECTS</h2><div class="grid g2" id="prg"></div></div></section>
+
+<section id="experience"><div class="wrap"><div class="tag">Career</div><h2>EXPERIENCE</h2>
+<div class="tl rv"><div class="when">Present</div><h3>Cloud &amp; DevOps Intern</h3><div style="color:var(--m)">IPSR Solutions Ltd, Kottayam, Kerala</div>
+<ul><li>Managed AWS infrastructure across multiple EC2 instances.</li><li>Configured IAM users, security groups and VPC networking.</li><li>Configured Auto Scaling Groups and Application Load Balancers.</li><li>Implemented Lambda and CloudWatch scheduling.</li><li>Deployed applications using Apache, Nginx and WordPress.</li><li>Automated S3 synchronization and disk monitoring using Bash.</li><li>Troubleshot Linux servers and documented root cause analysis.</li></ul></div>
+<div class="grid g4" style="margin-top:44px">
+<div class="stat card"><b data-n="5">0</b><span>+ EC2 Instances Managed</span></div><div class="stat card"><b data-n="3">0</b><span>+ Web Applications Deployed</span></div><div class="stat card"><b data-n="60">0</b><span>% Reduction in Manual Intervention</span></div><div class="stat card"><b data-n="30">0</b><span>% Idle EC2 Cost Reduction</span></div></div></div></section>
+
+<section class="alt" id="education"><div class="wrap"><div class="tag">Learning</div><h2>EDUCATION</h2><div class="edu">
+<div class="card rv" style="border-color:var(--o)"><div class="when o" style="font-size:.85rem">Currently pursuing</div><h3>MCA (Master of Computer Applications)<span class="pill-now">PURSUING</span></h3><p style="color:var(--m)">Master's student, building a foundation in AI/ML alongside my Cloud &amp; DevOps work.</p></div>
+<div class="card rv"><div class="when o" style="font-size:.85rem">2022 – 2025</div><h3>BCA (Bachelor of Computer Applications)</h3><p style="color:var(--m)">Karnataka College of Management and Science</p></div></div></div></section>
+
+<section id="certs"><div class="wrap"><div class="tag">Credentials</div><h2>CERTIFICATIONS &amp; ACHIEVEMENTS</h2>
+<div class="grid g3"><div class="card cert rv"><div class="ic">🎩</div><h3>Red Hat Certified System Administrator (RHCSA)</h3><p>Red Hat</p></div><div class="card cert rv"><div class="ic">☁️</div><h3>CloudOps AWS Training</h3><p>IPSR Solutions Ltd</p></div><div class="card cert rv"><div class="ic">⚙️</div><h3>DevOps Tools Training</h3><p>IPSR Solutions Ltd</p></div></div>
+<div class="card ach rv" style="margin-top:20px"><div class="score">96<small>/100</small></div><div><div class="tag">Achievement</div><h3>RHELX – Red Hat Linux Server Troubleshooting Challenge</h3><p style="color:var(--m)">Scored 96/100 in a hands-on Red Hat troubleshooting challenge focused on real-time Linux server troubleshooting, debugging and root cause analysis.</p></div></div></div></section>
+
+<section class="alt ct" id="contact"><div class="wrap"><div class="tag">Contact</div><h2>LET'S BUILD <span class="o">SOMETHING RELIABLE.</span></h2>
+<div class="grid g2"><div><p style="color:var(--m);margin-bottom:20px">I'm actively looking for opportunities in Cloud, DevOps and Linux System Administration. Let's connect.</p>
+<p>✉️ <a class="o" id="em" href="#">your-email@example.com</a></p><p>💼 <a id="li2" href="#" target="_blank" rel="noopener">LinkedIn</a></p><p>🐙 <a href="https://github.com/VicTheDev330" target="_blank" rel="noopener">GitHub</a></p></div>
+<form id="f"><input name="n" placeholder="Name" required aria-label="Name"><input name="e" type="email" placeholder="Email" required aria-label="Email"><input name="s" placeholder="Subject" required aria-label="Subject"><textarea name="m" rows="4" placeholder="Message" required aria-label="Message"></textarea><button class="btn p" type="submit">Send Message</button></form></div></div></section>
+</main>
+<footer><div class="wrap"><div><div class="logo">VICTOR<span>DEV</span></div>Building reliable infrastructure, one deployment at a time.</div>
+<div><a href="#about">About</a> · <a href="#projects">Projects</a> · <a href="#contact">Contact</a> · <a href="https://github.com/VicTheDev330" target="_blank" rel="noopener">GitHub</a></div><div>© <span id="yr"></span> Victor Johnson</div></div></footer>
+<script>
+// ===== EDIT ME =====
+const CFG={email:"victorjohnson2004@gmail.com",linkedin:"www.linkedin.com/in/victor-johnson-100829332"};
+const skills={"Linux & System Admin":["Red Hat Enterprise Linux","Linux Administration","Bash Scripting","Server Troubleshooting","Apache","Nginx"],
+"Cloud":["AWS EC2","AWS S3","AWS RDS","IAM","VPC","AWS Lambda","CloudWatch"],
+"DevOps & Automation":["Docker","Docker Compose","Jenkins","Terraform","Ansible","Git","GitHub"],
+"Networking":["VPC","Security Groups","Load Balancers","DNS","SSH","Networking Fundamentals"],
+"Programming":["Python","PHP","JavaScript","HTML","CSS"]};
+const projects=[
+{t:"DevOps WordPress Deployment Pipeline",v:"terraform → jenkins → docker",tech:["Terraform","Jenkins","Docker","AWS EC2","Nginx","GitHub"],d:["Provisioned infrastructure using Terraform.","Built a Jenkins CI/CD pipeline.","Deployed a containerized WordPress application.","Used Docker Compose to manage containers.","Configured Nginx as a reverse proxy.","Troubleshot real deployment issues."],gh:"",demo:""},
+{t:"Automated WordPress Hosting Using Ansible",v:"ansible-playbook site.yml",tech:["Ansible","Linux","Nginx","MySQL","WordPress","SSL"],d:["Automated LEMP stack provisioning.","Used Ansible playbooks for configuration automation.","Configured hosting environments.","Implemented SSL certificate automation.","Created reusable Ansible roles."],gh:"",demo:""},
+{t:"AWS Infrastructure Automation",v:"cloudwatch → lambda → ec2",tech:["AWS","EC2","Lambda","CloudWatch","IAM"],d:["Automated EC2 instance scheduling.","Used Lambda and CloudWatch.","Reduced idle EC2 costs through automation.","Worked with AWS infrastructure management."],gh:"",demo:""},
+{t:"Linux Server Monitoring and Automation",v:"df -h | alert → s3 sync",tech:["Linux","Bash","AWS SNS","S3"],d:["Developed Bash automation scripts.","Implemented disk usage monitoring.","Automated S3 synchronization.","Configured alerts for high disk usage."],gh:"",demo:""}];
+// ===================
+const $=s=>document.querySelector(s);
+$("#skg").innerHTML=Object.entries(skills).map(([k,v])=>`<div class="card sk rv"><h3>${k}</h3><div class="pills">${v.map(x=>`<span>${x}</span>`).join("")}</div></div>`).join("");
+$("#prg").innerHTML=projects.map(p=>`<article class="card pr rv" tabindex="0"><div class="viz"><i></i><i></i><i></i>${p.v}</div><h3>${p.t}</h3><div class="pills">${p.tech.map(x=>`<span>${x}</span>`).join("")}</div><div class="more"><ul>${p.d.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="links">${p.gh?`<a href="${p.gh}" target="_blank" rel="noopener">GitHub</a>`:`<a>GitHub (add link)</a>`}${p.demo?`<a href="${p.demo}" target="_blank" rel="noopener">Live Demo</a>`:""}</div></article>`).join("");
+$("#yr").textContent=new Date().getFullYear();
+$("#em").href="mailto:"+CFG.email;$("#em").textContent=CFG.email;$("#li").href=$("#li2").href=CFG.linkedin;
+$("#f").onsubmit=e=>{e.preventDefault();const d=new FormData(e.target);location.href=`mailto:${CFG.email}?subject=${encodeURIComponent(d.get("s"))}&body=${encodeURIComponent(d.get("m")+"\n\n— "+d.get("n")+" ("+d.get("e")+")")}`};
+const nav=$("#nav"),menu=$("#menu");addEventListener("scroll",()=>nav.classList.toggle("s",scrollY>20));
+$("#bt").onclick=()=>{const o=menu.classList.toggle("open");$("#bt").setAttribute("aria-expanded",o)};
+menu.onclick=()=>menu.classList.remove("open");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");if(e.target.dataset.n)cnt(e.target);io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv,[data-n]").forEach(x=>io.observe(x));
+function cnt(el){const n=+el.dataset.n;let i=0;const t=setInterval(()=>{i+=Math.max(1,n/30);if(i>=n){i=n;clearInterval(t)}el.textContent=Math.round(i)},35)}
+const sec=[...document.querySelectorAll("main section")],links=[...menu.querySelectorAll("a")];
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+e.target.id))}),{rootMargin:"-45% 0px -50% 0px"}).observe&&sec.forEach(s=>new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.hash==="#"+s.id))}),{rootMargin:"-45% 0px -50% 0px"}).observe(s));
+const w=["Linux System Administrator","Cloud & DevOps Engineer","AWS Infrastructure Engineer","Automation Enthusiast"],T=$("#type"),rm=matchMedia("(prefers-reduced-motion:reduce)").matches;
+if(rm)T.textContent=w[0];else{let a=0,b=0,del=0;(function f(){const s=w[a];T.textContent=s.slice(0,b);if(!del&&b++===s.length){del=1;return setTimeout(f,1400)}if(del&&--b===0){del=0;a=(a+1)%w.length}setTimeout(f,del?35:70)})()}
+const ph=$("#ph");if(!rm&&matchMedia("(hover:hover)").matches)addEventListener("mousemove",e=>{const x=(e.clientX/innerWidth-.5)*10,y=(e.clientY/innerHeight-.5)*10;ph.style.transform=`translate(${x}px,${y}px) rotateY(${x/2}deg)`});
+</script></body></html>
